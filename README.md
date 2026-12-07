@@ -1,11 +1,15 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/cult-of-the-lamb/)
 
 # Cult of the Lamb - Cult Codex Mod Menu v1.0 [EN / RU], Cheat Engine Table (.CT) & Starter Save
 
 In-game Tarot Spread & Ritual Wheel mod menu (`winhttp.dll` + `CultCodex.dll`), standalone Cheat Engine table (`.CT`, +15), and Day-1 Starter Save verified on Steam build `27132732` (`v1.5.26.1060`). Open the overlay with `F1`, `F2`, or gamepad `L3 + R3`, switch `EN / RU` on the fly, and press `Alt+0` to roll back all active toggles. All packages and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-Downloads in [GitHub Releases](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru/releases/latest):
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/cult-of-the-lamb/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/826f5fae-c287-46a1-a2c5-bb9f72689da1)
+
+Included packages:
 - **Mod Menu (`CultOfTheLamb-CultCodex-v1.0.zip`)**: bilingual `EN / RU` overlay with Steam Deck 80% auto-scale.
 - **Cheat Engine Table (`CultOfTheLamb-CheatTable-v1.0.zip`, `CultOfTheLamb_EN_v1.0.CT`, `CultOfTheLamb_RU_v1.0.CT`)**: +15 dynamic scripts for Cheat Engine `7.5+`.
 - **Starter Save (`CultOfTheLamb-Save-v1.0.zip`)**: Day 1 rich early-game start in Save Slot 3 (`slot_2.mp` + `meta_2.mp`), all 4 Crusades untouched.
@@ -69,7 +73,6 @@ Open `CultOfTheLamb_EN_v1.0.CT` in Cheat Engine `7.5+`, attach to `Cult Of The L
 
 - [GitHub Releases](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru/releases/latest)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/cult-of-the-lamb/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -83,7 +86,9 @@ Author: **neoru-droid**
 
 Сделал для Cult of the Lamb внутриигровой расклад Таро с живым Колесом Ритуалов (`winhttp.dll` + `CultCodex.dll`), отдельную таблицу Cheat Engine (`.CT`, +15) и стартовое сохранение Дня 1 (проверено на свежем билде Steam `27132732`, `v1.5.26.1060`). Меню открывается по `F1`, `F2` или `L3 + R3` на геймпаде, язык переключается на лету (`EN / RU`), а `Alt+0` откатывает все включённые режимы. Все файлы открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-Все файлы лежат в [GitHub Releases](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru/releases/latest).
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/cult-of-the-lamb/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/cult-of-the-lamb-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/826f5fae-c287-46a1-a2c5-bb9f72689da1) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Книга Культа v1.0 - Расклад Таро и Колесо Ритуалов](docs/screenshots/tab0_settlement_ru.png)
 
